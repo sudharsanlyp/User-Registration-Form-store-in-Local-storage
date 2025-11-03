@@ -1,0 +1,400 @@
+/* Form container */
+.registration-form {
+  width: 500px;
+  margin: 30px auto;
+  padding: 25px;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  background-color: #f9f9f9;
+}
+
+/* Each input row */
+.form-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 15px;
+}
+
+/* Labels */
+label {
+  width: 40%;
+  font-weight: bold;
+  padding-top: 6px;
+  text-align: left;
+}
+
+.required {
+  color: red;
+  margin-left: 3px;
+}
+
+
+
+/* Error message */
+.error {
+  color: red;
+  font-size: 13px;
+  margin-top: 4px;
+  text-align: left;
+}
+
+/* Button row */
+.button-row {
+  text-align: center;
+  margin-top: 20px;
+}
+
+/* Submit button */
+.submit-btn {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.submit-btn:hover {
+  background-color: #0056b3;
+}
+
+/* ========================= */
+/* User Data Page (New Tab) */
+/* ========================= */
+.user-table-container {
+  width: 90%;
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 25px;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  background-color: #fdfdfd;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.user-table-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.user-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.user-table th,
+.user-table td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: center;
+}
+
+.user-table th {
+  background-color: #007bff;
+  color: white;
+}
+
+.user-table tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.user-table tr:hover {
+  background-color: #eef4ff;
+}
+
+/* Table buttons */
+.user-table button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  margin: 2px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.user-table button:hover {
+  background-color: #0056b3;
+}
+
+/* ✅ Form Heading */
+.form-title {
+  text-align: center;
+  font-size: 28px;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 10px;
+  padding-bottom: 8px;
+}
+
+.user-data-container {
+  width: 95%;
+  margin: 20px auto;
+  padding: 20px;
+  background: #f8f9fa;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.table-title {
+  text-align: center;
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.user-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+}
+
+.user-table th,
+.user-table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+}
+
+.user-table th {
+  background: #007bff;
+  color: white;
+}
+
+.edit-btn,
+
+.delete-btn {
+  padding: 6px 10px;
+  margin: 2px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  color: #fff;
+}
+
+.edit-btn {
+  background-color: #28a745;
+}
+
+.update-btn {
+  background: #007bff;
+  color: #000;
+}
+
+.delete-btn {
+  background-color: #dc3545;
+}
+
+/* Full page table */
+.user-data-container {
+  width: 95%;
+  margin: 20px auto;
+  padding: 20px;
+  background: #f8f9fa;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.table-title {
+  text-align: center;
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.user-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+}
+
+.user-table th,
+.user-table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+}
+
+.user-table th {
+  background: #007bff;
+  color: white;
+}
+
+.edit-btn,
+.delete-btn,
+.update-btn {
+  padding: 6px 10px;
+  margin: 2px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  color: #fff;
+}
+
+.edit-btn {
+  background-color: #28a745;
+}
+
+.update-btn {
+  background: #007bff;
+  color: #000;
+}
+
+.delete-btn {
+  background: #007bff;
+}
+
+/* Edit Modal */
+.edit-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.edit-box {
+  background: #fff;
+  padding: 20px;
+  width: 350px;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+}
+
+.edit-box h3 {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.edit-box label {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.edit-box input {
+  width: 100%;
+  padding: 6px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.edit-btns {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+}
+
+.multi-select-dropdown {
+  position: relative;
+  width: 55%;
+}
+
+.dropdown-header {
+  border: 1px solid #ccc;
+  padding: 8px;
+  background-color: white;
+  cursor: pointer;
+  border-radius: 4px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  white-space: nowrap;
+  /* ✅ Single line */
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.dropdown-arrow {
+  margin-left: 10px;
+  font-size: 14px;
+}
+
+.dropdown-list {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  background: white;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  z-index: 1000;
+  max-height: 150px;
+  overflow-y: auto;
+}
+
+.dropdown-item {
+  display: flex;
+  align-items: center;
+  padding: 5px 10px;
+  white-space: nowrap;
+  /* ✅ Book names in single line */
+}
+
+.dropdown-item:hover {
+  background-color: #f0f0f0;
+}
+
+.select-all {
+  font-weight: bold;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 5px;
+  margin-bottom: 5px;
+}
+
+.notification-options {
+  display: flex;
+  gap: 15px;
+  margin-top: 5px;
+}
+
+.notification-item {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 14px;
+}
+
+.create-btn-wrapper {
+  text-align: right;
+}
+
+.favorite-books-section {
+  display: flex;
+  flex-direction: column;
+}
+
+.multi-select-dropdown {
+  position: relative;
+  left: 220px;
+  bottom: 30px;
+  width: 55%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  /* ensures children (like error text) align to left */
+}
+
+.dropdown-header {
+  width: 100%;
+}
+
+.error-message {
+  color: red;
+  font-size: 13px;
+  margin-top: 4px;
+  margin-left: 5px;
+  /* slight left padding */
+  text-align: left;
+  display: block;
+}

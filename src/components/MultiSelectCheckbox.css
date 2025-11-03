@@ -1,0 +1,24 @@
+.multi-select-checkbox {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.checkbox-item {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  background-color: #f7f7f7;
+  padding: 6px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.checkbox-item:hover {
+  background-color: #eaeaea;
+}
+
+.checkbox-item input {
+  transform: scale(1.1);
+}
